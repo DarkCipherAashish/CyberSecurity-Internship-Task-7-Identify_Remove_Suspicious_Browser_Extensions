@@ -1,0 +1,1 @@
+# CyberSecurity-Internship-Task-7-Identify_Remove_Suspicious_Browser_Extensions
